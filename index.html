@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home-Ecommerce</title>
+    <link rel="icon" href="Img/My_Logo-SoURoV-removebg-preview.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        header{
+            text-align: center;
+            padding: 10px;
+        }
+
+        footer{
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .nav-link:hover{
+            color: blue;
+            border-bottom: 2px solid blue;
+        }
+
+        .w{
+            height: 50px;
+        }
+
+    </style>
+</head>
+  <body>
+    <!--Header-->
+    <header>
+        <a style="text-decoration: none; padding: 10px;" href="login.html">Login</a> |
+        <a style="text-decoration: none; padding: 10px;" href="signup.html">Register</a> |
+        <a style="text-decoration: none; padding: 10px;" href="#">My Account</a>   |
+        <a style="text-decoration: none; padding: 10px;" href="#">Wishlist</a>
+    </header>
+    
+    <!--Navbar-->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+     <div class="container">
+        <img class="w" src="Img/My_Logo-SoURoV-removebg-preview.png" alt="">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav m-auto">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="products.html">Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="pdetails.html">Product Details</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="signup.html">Signup</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="login.html">Login</a>
+        </li>
+      </ul> 
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success ms-2" type="submit"><i class="bi bi-search"></i></button>
+      
+    <button type="button" class=" ms-2 btn btn-primary position-relative">
+        <i class="bi bi-bag-check-fill"></i>
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+            99+
+        <span class="visually-hidden">unread messages</span>
+        </span>
+    </button>
+    </form>
+    </div>
+  </div>
+    </nav>
+
+    <!--Banner-->
+    <section class="my-3">
+        <div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="Img/5dd6af18-c50e-4e02-888e-1d33f15a851a_BD-1976-688.jpg_2200x2200q80.jpg_.avif" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="Img/ed1ddab6-e0d4-44da-9d3e-4c14f3a869ed_BD-1976-688.jpg_2200x2200q80.jpg_.avif" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="Img/f07d332e-74ad-47b8-8865-9468166059da_BD-1976-688.jpg_2200x2200q80.jpg_.avif" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+    </section>
+
+    <!--Best Sellers-->
+    <section class="my-5">
+        <div class="text-center">
+            <h2>Best Sellers</h2>
+        </div>
+
+        <div class="container my-3">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="card rounded">
+                        <div class="">
+                            <img class="w-100" src="Img/cart1.png" alt="">
+                        </div>
+                        <div class="text-center p-3">
+                            <h5>Product Name</h5>
+                            <p>$49.99</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card rounded">
+                        <div class="">
+                            <img class="w-100" src="Img/cart1.png" alt="">
+                        </div>
+                        <div class="text-center p-3">
+                            <h5>Product Name</h5>
+                            <p>$49.99</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card rounded">
+                        <div class="">
+                            <img class="w-100" src="Img/cart1.png" alt="">
+                        </div>
+                        <div class="text-center p-3">
+                            <h5>Product Name</h5>
+                            <p>$49.99</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card rounded">
+                        <div class="">
+                            <img class="w-100" src="Img/cart1.png" alt="">
+                        </div>
+                        <div class="text-center p-3">
+                            <h5>Product Name</h5>
+                            <p>$49.99</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--New Sellers-->
+    <section class="my-5">
+        <div class="text-center">
+            <h2>New Sellers</h2>
+        </div>
+
+        <div class="container my-3">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="card rounded">
+                        <div class="">
+                            <img class="w-100" src="Img/b8f080.jpg_.avif" alt="">
+                        </div>
+                        <div class="text-center p-3">
+                            <h5>Product Name</h5>
+                            <p>$49.99</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card rounded">
+                        <div class="">
+                            <img class="w-100" src="Img/b8f080.jpg_.avif" alt="">
+                        </div>
+                        <div class="text-center p-3">
+                            <h5>Product Name</h5>
+                            <p>$49.99</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card rounded">
+                        <div class="">
+                            <img class="w-100" src="Img/b8f080.jpg_.avif" alt="">
+                        </div>
+                        <div class="text-center p-3">
+                            <h5>Product Name</h5>
+                            <p>$49.99</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card rounded">
+                        <div class="">
+                            <img class="w-100" src="Img/b8f080.jpg_.avif" alt="">
+                        </div>
+                        <div class="text-center p-3">
+                            <h5>Product Name</h5>
+                            <p>$49.99</p>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--Footer-->
+    <footer>
+        <div>
+            <p>&copy; 2026 ShopLogo. All rights reserved</p>
+            <p id="time"></p>
+        </div>
+    </footer>
+
+    <script src="JavaScript/javascript.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
